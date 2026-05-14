@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Tailwind Spotify Clone
 
-## Getting Started
+Este projeto é uma recriação visual da interface do Spotify Web Player, desenvolvida com o objetivo de explorar e praticar os conceitos fundamentais do **Tailwind CSS**.
 
-First, run the development server:
+## 🚀 Sobre o Projeto
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+O foco principal deste desenvolvimento foi o domínio das classes utilitárias do Tailwind para a construção de layouts complexos de forma rápida e eficiente. A aplicação replica a estrutura clássica do Spotify, incluindo a barra lateral de navegação, o conteúdo principal com grids de playlists e a barra inferior de controles de reprodução.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Tecnologias Utilizadas
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Next.js**: Framework React para o desenvolvimento da estrutura.
+- **Tailwind CSS**: Framework CSS utilitário para toda a estilização.
+- **React Icons**: Biblioteca de ícones para compor a interface.
+- **TypeScript**: Garantia de tipagem e melhor experiência de desenvolvimento.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📖 O que foi implementado
 
-## Learn More
+- **Sidebar (Lateral)**: Menu de navegação completo com ícones, links e lista de playlists personalizadas.
+- **Painel Principal**: 
+  - Cabeçalho com botões de navegação.
+  - Seção "Good Afternoon" com cards de acesso rápido utilizando `hover:bg-white/10`.
+  - Seção de recomendações com cards de álbuns e botões de play que aparecem dinamicamente.
+- **Footer (Player)**: Barra de reprodução fixa com controles de mídia (Play, Skip, Shuffle, Repeat), informações da faixa atual e barras de progresso/volume estilizadas.
 
-To learn more about Next.js, take a look at the following resources:
+## ⚠️ Notas de Estudo
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+> **Importante**: Este projeto foi criado exclusivamente para **fins didáticos e estudo dos conceitos do Tailwind CSS**. 
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Por ser um projeto focado em aprender a manipular o layout e estilos via classes utilitárias, ele **não segue fielmente todos os padrões de componentização ideal** (como a criação de componentes atômicos para cada elemento repetido). O código prioriza a visualização direta da aplicação das classes Tailwind para facilitar o entendimento de como cada propriedade afeta o design final.
 
-## Deploy on Vercel
+## 🏁 Como Executar
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/seu-usuario/tailwind-spotify.git
+   ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+2. Instale as dependências:
+   ```bash
+   npm install
+   ```
+
+3. Inicie o servidor de desenvolvimento:
+   ```bash
+   npm run dev
+   ```
+
+4. Acesse `http://localhost:3000` no seu navegador.
+
+---
+Desenvolvido por [Carlos Henrique Jeronimo Dias](https://github.com/carloshenrique)
